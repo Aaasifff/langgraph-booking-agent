@@ -4,6 +4,8 @@ An after-hours assistant for a plumber in Dubai. It answers questions, checks a 
 
 ![CI](https://github.com/Aaasifff/langgraph-booking-agent/actions/workflows/ci.yml/badge.svg)
 
+![A real chat with the agent](docs/chat.png)
+
 This is a learning project. The plumber, calendar and customers are made up, nothing is saved, and no messages are sent.
 
 ```mermaid
