@@ -1,0 +1,9 @@
+.venv/
+.venv-linux-test/
+.claude/
+.vscode/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+eval_results.txt
